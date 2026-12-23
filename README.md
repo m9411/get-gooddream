@@ -1,14 +1,14 @@
 # 护睡精灵
 
-公益免费的睡眠声音提醒工具 · 安卓版 v1.42 · 纯本机运行，不联网。
+公益免费的睡眠声音提醒工具 · 安卓版 v1.43 · 纯本机运行，不联网。
 
 睡前点一下「开始监测」，它整晚听你的声音。夜里持续发出不对劲的声响，就放音乐把你叫醒；早上可以回放鼾声、梦话和触发录音。
 
 ## 下载
 
-- [下载 v1.42 安装包](https://github.com/m9411/get-gooddream/releases/download/v1.42/hushuijingling_v1.42.apk)（约 16.3 MB）
+- [下载 v1.43 安装包](https://github.com/m9411/get-gooddream/releases/download/v1.43/hushuijingling_v1.43.apk)（约 16.3 MB）
 - [查看下载与安装说明](https://workbuddy.link/p/oXQz7QrnchuqLhYHeV5Ggk)
-- 安装包 SHA-256：`4b792f59560af144be406428f7152db9a155c2d90e6ad9d90362dbff25c31618`
+- 安装包 SHA-256：`c8858d428f8c12b4cc16b591538d586d8c87d2dfdb232e25623a8f6767fa2784`
 
 下载后直接点安装包，按提示允许安装未知应用即可。旧版本可以直接覆盖安装，录音会保留。
 
@@ -28,7 +28,7 @@
 
 ## 其他
 
-源码与版本记录：本仓库。当前正式版本为 v1.42。
+源码与版本记录：本仓库。当前正式版本为 v1.43。
 
 踏行万里路，泽恩八方人！  
 Arrived Somewhere, Given Somewhere!
@@ -39,11 +39,11 @@ Arrived Somewhere, Given Somewhere!
 
 # Sleep Guardian Spirit
 
-A free, non-commercial sleep sound reminder for Android. Version 1.42. Runs entirely on your device, with no internet connection.
+A free, non-commercial sleep sound reminder for Android. Version 1.43. Runs entirely on your device, with no internet connection.
 
 Start monitoring before bed. The app listens through the night, plays a wake-up sound when it hears sustained abnormal noises, and lets you replay the night's recordings in the morning.
 
-- [Download v1.42 APK](https://github.com/m9411/get-gooddream/releases/download/v1.42/hushuijingling_v1.42.apk)
+- [Download v1.43 APK](https://github.com/m9411/get-gooddream/releases/download/v1.43/hushuijingling_v1.43.apk)
 - [Download and installation guide](https://workbuddy.link/p/oXQz7QrnchuqLhYHeV5Ggk)
 
 Five adjustable sound categories (snoring, talking, laughing, crying, coughing), waveform playback, local-only storage, no account, no ads, no in-app purchases.
